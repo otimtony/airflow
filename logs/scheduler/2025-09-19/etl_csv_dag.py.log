@@ -1,0 +1,1135 @@
+[2025-09-18T19:00:01.593-0500] {processor.py:161} INFO - Started process (PID=29479) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:00:01.594-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:00:01.595-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:00:01.595-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:00:02.128-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:00:02.295-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.706 seconds
+[2025-09-18T19:01:17.788-0500] {processor.py:161} INFO - Started process (PID=29828) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:01:17.797-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:01:17.798-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:01:17.798-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:01:18.346-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:01:18.482-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.697 seconds
+[2025-09-18T19:01:53.171-0500] {processor.py:161} INFO - Started process (PID=29988) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:01:53.179-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:01:53.180-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:01:53.180-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:01:54.212-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:01:54.351-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.184 seconds
+[2025-09-18T19:02:58.934-0500] {processor.py:161} INFO - Started process (PID=30305) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:02:58.943-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:02:58.944-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:02:58.944-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:03:00.104-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:03:00.434-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.503 seconds
+[2025-09-18T19:03:36.748-0500] {processor.py:161} INFO - Started process (PID=30488) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:03:36.756-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:03:36.758-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:03:36.758-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:03:37.799-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:03:38.035-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.292 seconds
+[2025-09-18T19:04:14.042-0500] {processor.py:161} INFO - Started process (PID=30669) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:04:14.044-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:04:14.046-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:04:14.046-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:04:15.259-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:04:15.418-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.381 seconds
+[2025-09-18T19:04:50.860-0500] {processor.py:161} INFO - Started process (PID=30857) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:04:50.869-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:04:50.870-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:04:50.870-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:04:51.665-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:04:51.834-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.977 seconds
+[2025-09-18T19:05:55.047-0500] {processor.py:161} INFO - Started process (PID=31155) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:05:55.048-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:05:55.050-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:05:55.049-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:05:55.643-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:05:55.793-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.749 seconds
+[2025-09-18T19:06:58.887-0500] {processor.py:161} INFO - Started process (PID=31451) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:06:58.888-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:06:58.889-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:06:58.889-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:06:59.429-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:06:59.576-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.694 seconds
+[2025-09-18T19:08:04.011-0500] {processor.py:161} INFO - Started process (PID=31756) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:08:04.021-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:08:04.022-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:08:04.022-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:08:04.782-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:08:04.921-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.915 seconds
+[2025-09-18T19:09:04.542-0500] {processor.py:161} INFO - Started process (PID=32035) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:09:04.543-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:09:04.544-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:09:04.544-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:09:05.278-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:09:05.412-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.874 seconds
+[2025-09-18T19:10:10.444-0500] {processor.py:161} INFO - Started process (PID=32355) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:10:10.447-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:10:10.448-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:10:10.448-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:10:11.463-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:10:11.617-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.178 seconds
+[2025-09-18T19:10:46.544-0500] {processor.py:161} INFO - Started process (PID=32532) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:10:46.545-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:10:46.546-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:10:46.546-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:10:48.144-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:10:48.295-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.754 seconds
+[2025-09-18T19:11:50.541-0500] {processor.py:161} INFO - Started process (PID=32848) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:11:50.550-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:11:50.550-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:11:50.550-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:11:51.525-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:11:51.691-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.153 seconds
+[2025-09-18T19:20:46.255-0500] {processor.py:161} INFO - Started process (PID=33041) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:20:46.270-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:20:46.271-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:20:46.271-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:20:47.633-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:20:47.778-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.529 seconds
+[2025-09-18T19:21:45.073-0500] {processor.py:161} INFO - Started process (PID=33335) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:21:45.075-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:21:45.076-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:21:45.076-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:21:46.231-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:21:46.361-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.293 seconds
+[2025-09-18T19:22:24.344-0500] {processor.py:161} INFO - Started process (PID=33533) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:22:24.345-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:22:24.347-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:22:24.347-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:22:25.369-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:22:25.518-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.179 seconds
+[2025-09-18T19:23:04.517-0500] {processor.py:161} INFO - Started process (PID=33731) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:23:04.518-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:23:04.519-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:23:04.518-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:23:05.816-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:23:05.944-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.431 seconds
+[2025-09-18T19:24:11.399-0500] {processor.py:161} INFO - Started process (PID=34044) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:24:11.400-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:24:11.401-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:24:11.401-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:24:12.313-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:24:12.443-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.047 seconds
+[2025-09-18T19:25:12.645-0500] {processor.py:161} INFO - Started process (PID=34339) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:25:12.654-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:25:12.655-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:25:12.655-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:25:13.646-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:25:13.792-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.150 seconds
+[2025-09-18T19:26:13.075-0500] {processor.py:161} INFO - Started process (PID=34621) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:26:13.084-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:26:13.086-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:26:13.085-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:26:13.980-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:26:14.148-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.078 seconds
+[2025-09-18T19:27:15.355-0500] {processor.py:161} INFO - Started process (PID=34917) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:27:15.357-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:27:15.358-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:27:15.357-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:27:16.382-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:27:16.509-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.157 seconds
+[2025-09-18T19:28:24.885-0500] {processor.py:161} INFO - Started process (PID=35244) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:28:24.887-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:28:24.889-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:28:24.888-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:28:25.960-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:28:26.114-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.235 seconds
+[2025-09-18T19:29:34.443-0500] {processor.py:161} INFO - Started process (PID=35589) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:29:34.445-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:29:34.446-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:29:34.445-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:29:35.339-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:29:35.480-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.040 seconds
+[2025-09-18T19:30:10.314-0500] {processor.py:161} INFO - Started process (PID=35769) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:30:10.324-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:30:10.327-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:30:10.326-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:30:11.244-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:30:11.373-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.063 seconds
+[2025-09-18T19:30:44.819-0500] {processor.py:161} INFO - Started process (PID=35931) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:30:44.828-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:30:44.830-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:30:44.829-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:30:45.472-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:30:45.611-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.796 seconds
+[2025-09-18T19:53:51.355-0500] {processor.py:161} INFO - Started process (PID=36244) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:53:51.356-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T19:53:51.358-0500] {logging_mixin.py:188} INFO - [2025-09-18T19:53:51.357-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:53:52.428-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T19:53:52.584-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.234 seconds
+[2025-09-18T20:11:58.781-0500] {processor.py:161} INFO - Started process (PID=36554) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:11:58.784-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T20:11:58.785-0500] {logging_mixin.py:188} INFO - [2025-09-18T20:11:58.785-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:11:59.981-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:12:00.139-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.363 seconds
+[2025-09-18T20:13:11.713-0500] {processor.py:161} INFO - Started process (PID=36864) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:13:11.715-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T20:13:11.716-0500] {logging_mixin.py:188} INFO - [2025-09-18T20:13:11.716-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:13:13.023-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:13:13.241-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.534 seconds
+[2025-09-18T20:14:09.428-0500] {processor.py:161} INFO - Started process (PID=37098) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:14:09.430-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T20:14:09.432-0500] {logging_mixin.py:188} INFO - [2025-09-18T20:14:09.432-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:14:10.588-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:14:10.789-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.368 seconds
+[2025-09-18T20:32:31.507-0500] {processor.py:161} INFO - Started process (PID=37348) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:32:31.510-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T20:32:31.512-0500] {logging_mixin.py:188} INFO - [2025-09-18T20:32:31.511-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:32:32.941-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:32:33.201-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.702 seconds
+[2025-09-18T20:51:06.268-0500] {processor.py:161} INFO - Started process (PID=37622) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:51:06.270-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T20:51:06.272-0500] {logging_mixin.py:188} INFO - [2025-09-18T20:51:06.272-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:51:07.597-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:51:07.807-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.546 seconds
+[2025-09-18T20:52:12.889-0500] {processor.py:161} INFO - Started process (PID=37904) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:52:12.891-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T20:52:12.893-0500] {logging_mixin.py:188} INFO - [2025-09-18T20:52:12.892-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:52:14.162-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T20:52:14.362-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.477 seconds
+[2025-09-18T21:10:31.454-0500] {processor.py:161} INFO - Started process (PID=38138) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:10:31.458-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T21:10:31.461-0500] {logging_mixin.py:188} INFO - [2025-09-18T21:10:31.460-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:10:32.794-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:10:32.997-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.551 seconds
+[2025-09-18T21:22:29.832-0500] {processor.py:161} INFO - Started process (PID=38452) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:22:29.834-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T21:22:29.836-0500] {logging_mixin.py:188} INFO - [2025-09-18T21:22:29.835-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:22:31.703-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:22:31.919-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.093 seconds
+[2025-09-18T21:50:42.060-0500] {processor.py:161} INFO - Started process (PID=38743) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:50:42.061-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T21:50:42.062-0500] {logging_mixin.py:188} INFO - [2025-09-18T21:50:42.062-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:50:42.675-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T21:50:42.846-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.791 seconds
+[2025-09-18T22:06:44.277-0500] {processor.py:161} INFO - Started process (PID=39032) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T22:06:44.279-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T22:06:44.280-0500] {logging_mixin.py:188} INFO - [2025-09-18T22:06:44.280-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T22:06:45.568-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T22:06:45.786-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.517 seconds
+[2025-09-18T22:20:11.834-0500] {processor.py:161} INFO - Started process (PID=39277) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T22:20:11.835-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T22:20:11.837-0500] {logging_mixin.py:188} INFO - [2025-09-18T22:20:11.837-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T22:20:12.997-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T22:20:13.162-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.331 seconds
+[2025-09-18T23:01:52.677-0500] {processor.py:161} INFO - Started process (PID=39707) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:01:52.679-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:01:52.680-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:01:52.679-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:01:53.605-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:01:53.730-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.057 seconds
+[2025-09-18T23:02:40.940-0500] {processor.py:161} INFO - Started process (PID=39941) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:02:40.941-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:02:40.943-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:02:40.942-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:02:41.852-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:02:41.982-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.046 seconds
+[2025-09-18T23:03:20.847-0500] {processor.py:161} INFO - Started process (PID=40140) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:03:20.848-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:03:20.850-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:03:20.849-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:03:21.986-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:03:22.277-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.435 seconds
+[2025-09-18T23:03:57.570-0500] {processor.py:161} INFO - Started process (PID=40315) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:03:57.571-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:03:57.572-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:03:57.572-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:03:58.476-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:03:58.599-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.032 seconds
+[2025-09-18T23:04:56.316-0500] {processor.py:161} INFO - Started process (PID=40596) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:04:56.317-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:04:56.318-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:04:56.318-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:04:56.878-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:04:57.000-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.688 seconds
+[2025-09-18T23:05:51.733-0500] {processor.py:161} INFO - Started process (PID=40862) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:05:51.734-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:05:51.735-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:05:51.735-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:05:52.581-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:05:52.704-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.975 seconds
+[2025-09-18T23:06:47.392-0500] {processor.py:161} INFO - Started process (PID=41135) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:06:47.401-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:06:47.402-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:06:47.401-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:06:48.103-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:06:48.255-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.866 seconds
+[2025-09-18T23:07:42.833-0500] {processor.py:161} INFO - Started process (PID=41401) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:07:42.834-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:07:42.835-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:07:42.835-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:07:43.362-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:07:43.485-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.656 seconds
+[2025-09-18T23:08:35.811-0500] {processor.py:161} INFO - Started process (PID=41659) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:08:35.812-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:08:35.813-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:08:35.813-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:08:36.368-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:08:36.506-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.699 seconds
+[2025-09-18T23:09:37.628-0500] {processor.py:161} INFO - Started process (PID=41967) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:09:37.630-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:09:37.631-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:09:37.631-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:09:38.185-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:09:38.308-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.686 seconds
+[2025-09-18T23:10:35.269-0500] {processor.py:161} INFO - Started process (PID=42245) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:10:35.270-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:10:35.271-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:10:35.270-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:10:35.787-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:10:35.914-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.649 seconds
+[2025-09-18T23:11:39.087-0500] {processor.py:161} INFO - Started process (PID=42538) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:11:39.097-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:11:39.098-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:11:39.098-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:11:40.065-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:11:40.195-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.113 seconds
+[2025-09-18T23:12:40.820-0500] {processor.py:161} INFO - Started process (PID=42835) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:12:40.821-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:12:40.822-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:12:40.822-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:12:41.390-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:12:41.565-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.748 seconds
+[2025-09-18T23:13:38.083-0500] {processor.py:161} INFO - Started process (PID=43108) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:13:38.084-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:13:38.085-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:13:38.085-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:13:38.609-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:13:38.740-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.659 seconds
+[2025-09-18T23:14:32.968-0500] {processor.py:161} INFO - Started process (PID=43370) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:14:32.970-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:14:32.971-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:14:32.971-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:14:33.592-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:14:33.725-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.763 seconds
+[2025-09-18T23:15:33.824-0500] {processor.py:161} INFO - Started process (PID=43673) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:15:33.825-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:15:33.827-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:15:33.826-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:15:34.727-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:15:34.958-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.139 seconds
+[2025-09-18T23:16:39.903-0500] {processor.py:161} INFO - Started process (PID=43995) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:16:39.911-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:16:39.912-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:16:39.912-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:16:40.430-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:16:40.562-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.663 seconds
+[2025-09-18T23:17:37.354-0500] {processor.py:161} INFO - Started process (PID=44275) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:17:37.355-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:17:37.355-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:17:37.355-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:17:37.887-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:17:38.045-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.694 seconds
+[2025-09-18T23:18:35.693-0500] {processor.py:161} INFO - Started process (PID=44555) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:18:35.701-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:18:35.702-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:18:35.702-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:18:36.425-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:18:36.552-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.863 seconds
+[2025-09-18T23:19:33.681-0500] {processor.py:161} INFO - Started process (PID=44828) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:19:33.690-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:19:33.691-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:19:33.691-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:19:34.323-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:19:34.466-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.788 seconds
+[2025-09-18T23:20:29.917-0500] {processor.py:161} INFO - Started process (PID=45099) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:20:29.918-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:20:29.919-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:20:29.918-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:20:30.450-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:20:30.588-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.674 seconds
+[2025-09-18T23:21:25.824-0500] {processor.py:161} INFO - Started process (PID=45361) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:21:25.825-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:21:25.826-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:21:25.826-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:21:26.335-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:21:26.466-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.646 seconds
+[2025-09-18T23:40:58.494-0500] {processor.py:161} INFO - Started process (PID=45710) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:40:58.496-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:40:58.499-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:40:58.498-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:40:59.542-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:40:59.686-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.197 seconds
+[2025-09-18T23:41:49.886-0500] {processor.py:161} INFO - Started process (PID=45957) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:41:49.895-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:41:49.896-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:41:49.895-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:41:50.857-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:41:50.996-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.113 seconds
+[2025-09-18T23:42:29.694-0500] {processor.py:161} INFO - Started process (PID=46155) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:42:29.695-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:42:29.696-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:42:29.696-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:42:30.637-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:42:30.769-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.079 seconds
+[2025-09-18T23:43:28.324-0500] {processor.py:161} INFO - Started process (PID=46431) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:43:28.325-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:43:28.326-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:43:28.326-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:43:29.298-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:43:29.454-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.134 seconds
+[2025-09-18T23:44:25.397-0500] {processor.py:161} INFO - Started process (PID=46711) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:44:25.398-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:44:25.399-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:44:25.399-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:44:26.240-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:44:26.370-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.976 seconds
+[2025-09-18T23:45:23.668-0500] {processor.py:161} INFO - Started process (PID=46992) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:45:23.669-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:45:23.670-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:45:23.670-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:45:24.168-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:45:24.314-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.649 seconds
+[2025-09-18T23:46:19.642-0500] {processor.py:161} INFO - Started process (PID=47258) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:46:19.644-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:46:19.645-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:46:19.645-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:46:20.158-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:46:20.281-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.644 seconds
+[2025-09-18T23:47:13.922-0500] {processor.py:161} INFO - Started process (PID=47520) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:47:13.923-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:47:13.924-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:47:13.924-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:47:14.469-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:47:14.595-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.676 seconds
+[2025-09-18T23:48:15.449-0500] {processor.py:161} INFO - Started process (PID=47820) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:48:15.460-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:48:15.461-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:48:15.461-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:48:16.426-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:48:16.566-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.120 seconds
+[2025-09-18T23:49:05.490-0500] {processor.py:161} INFO - Started process (PID=48049) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:49:05.492-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:49:05.493-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:49:05.493-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:49:06.467-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:49:06.601-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.115 seconds
+[2025-09-18T23:50:03.347-0500] {processor.py:161} INFO - Started process (PID=48312) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:50:03.355-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:50:03.356-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:50:03.356-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:50:04.434-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:50:04.682-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.338 seconds
+[2025-09-18T23:50:49.954-0500] {processor.py:161} INFO - Started process (PID=48511) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:50:49.962-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:50:49.964-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:50:49.963-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:50:50.956-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:50:51.186-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.236 seconds
+[2025-09-18T23:52:10.859-0500] {processor.py:161} INFO - Started process (PID=48824) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:52:10.862-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:52:10.863-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:52:10.863-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:52:12.135-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:52:12.328-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.473 seconds
+[2025-09-18T23:54:00.354-0500] {processor.py:161} INFO - Started process (PID=49243) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:54:00.358-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:54:00.359-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:54:00.359-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:54:02.806-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:54:03.381-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 3.030 seconds
+[2025-09-18T23:55:12.386-0500] {processor.py:161} INFO - Started process (PID=49534) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:55:12.388-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:55:12.389-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:55:12.389-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:55:13.500-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:55:13.647-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.265 seconds
+[2025-09-18T23:55:55.305-0500] {processor.py:161} INFO - Started process (PID=49732) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:55:55.307-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:55:55.308-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:55:55.307-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:55:56.406-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:55:56.564-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.265 seconds
+[2025-09-18T23:56:38.995-0500] {processor.py:161} INFO - Started process (PID=49916) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:56:39.003-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:56:39.005-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:56:39.004-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:56:40.048-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:56:40.246-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.256 seconds
+[2025-09-18T23:57:28.038-0500] {processor.py:161} INFO - Started process (PID=50134) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:57:28.046-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:57:28.048-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:57:28.047-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:57:30.008-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:57:30.178-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.143 seconds
+[2025-09-18T23:58:19.653-0500] {processor.py:161} INFO - Started process (PID=50355) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:58:19.655-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:58:19.656-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:58:19.656-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:58:20.903-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:58:21.134-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.486 seconds
+[2025-09-18T23:59:12.530-0500] {processor.py:161} INFO - Started process (PID=50571) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:59:12.532-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-18T23:59:12.534-0500] {logging_mixin.py:188} INFO - [2025-09-18T23:59:12.534-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:59:13.808-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-18T23:59:14.070-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.545 seconds
+[2025-09-19T00:00:07.798-0500] {processor.py:161} INFO - Started process (PID=50804) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:00:07.822-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:00:07.823-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:00:07.823-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:00:09.183-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:00:09.379-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.589 seconds
+[2025-09-19T00:00:57.893-0500] {processor.py:161} INFO - Started process (PID=51023) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:00:57.903-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:00:57.904-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:00:57.903-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:00:59.015-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:00:59.161-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.271 seconds
+[2025-09-19T00:01:40.877-0500] {processor.py:161} INFO - Started process (PID=51208) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:01:40.886-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:01:40.887-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:01:40.887-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:01:42.006-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:01:42.212-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.338 seconds
+[2025-09-19T00:02:49.084-0500] {processor.py:161} INFO - Started process (PID=51472) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:02:49.093-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:02:49.094-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:02:49.093-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:02:50.185-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:02:50.350-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.269 seconds
+[2025-09-19T00:03:35.903-0500] {processor.py:161} INFO - Started process (PID=51685) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:03:35.912-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:03:35.913-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:03:35.912-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:03:37.258-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:03:37.469-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.572 seconds
+[2025-09-19T00:04:12.574-0500] {processor.py:161} INFO - Started process (PID=51849) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:04:12.583-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:04:12.584-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:04:12.584-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:04:13.680-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:04:13.815-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.249 seconds
+[2025-09-19T00:04:57.052-0500] {processor.py:161} INFO - Started process (PID=52042) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:04:57.053-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:04:57.054-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:04:57.054-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:04:58.498-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:04:58.691-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.646 seconds
+[2025-09-19T00:05:41.609-0500] {processor.py:161} INFO - Started process (PID=52237) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:05:41.619-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:05:41.621-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:05:41.620-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:05:42.805-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:05:42.994-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.388 seconds
+[2025-09-19T00:06:24.416-0500] {processor.py:161} INFO - Started process (PID=52427) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:06:24.425-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:06:24.426-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:06:24.426-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:06:25.553-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:06:25.684-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.272 seconds
+[2025-09-19T00:07:06.298-0500] {processor.py:161} INFO - Started process (PID=52618) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:07:06.300-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:07:06.301-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:07:06.301-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:07:07.432-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:07:07.594-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.300 seconds
+[2025-09-19T00:07:51.210-0500] {processor.py:161} INFO - Started process (PID=52811) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:07:51.211-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:07:51.212-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:07:51.212-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:07:52.326-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:07:52.475-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.268 seconds
+[2025-09-19T00:08:46.822-0500] {processor.py:161} INFO - Started process (PID=53052) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:08:46.824-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:08:46.825-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:08:46.825-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:08:48.108-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:08:48.283-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.465 seconds
+[2025-09-19T00:09:35.070-0500] {processor.py:161} INFO - Started process (PID=53258) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:09:35.078-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:09:35.079-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:09:35.079-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:09:36.062-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:09:36.222-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.155 seconds
+[2025-09-19T00:10:38.395-0500] {processor.py:161} INFO - Started process (PID=53511) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:10:38.399-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:10:38.401-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:10:38.401-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:10:40.519-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:10:41.104-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.716 seconds
+[2025-09-19T00:11:45.412-0500] {processor.py:161} INFO - Started process (PID=53803) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:11:45.413-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:11:45.414-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:11:45.414-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:11:46.443-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:11:46.587-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.178 seconds
+[2025-09-19T00:12:27.342-0500] {processor.py:161} INFO - Started process (PID=53990) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:12:27.343-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:12:27.345-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:12:27.344-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:12:28.822-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:12:29.025-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.688 seconds
+[2025-09-19T00:13:19.559-0500] {processor.py:161} INFO - Started process (PID=54218) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:13:19.572-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:13:19.573-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:13:19.572-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:13:20.734-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:13:20.907-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.353 seconds
+[2025-09-19T00:14:05.620-0500] {processor.py:161} INFO - Started process (PID=54430) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:14:05.622-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:14:05.623-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:14:05.623-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:14:06.495-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:14:06.674-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.056 seconds
+[2025-09-19T00:14:48.486-0500] {processor.py:161} INFO - Started process (PID=54613) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:14:48.494-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:14:48.495-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:14:48.495-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:14:49.958-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:14:50.106-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.623 seconds
+[2025-09-19T00:15:38.737-0500] {processor.py:161} INFO - Started process (PID=54825) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:15:38.738-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:15:38.739-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:15:38.739-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:15:40.198-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:15:40.375-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.642 seconds
+[2025-09-19T00:16:32.876-0500] {processor.py:161} INFO - Started process (PID=55058) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:16:32.878-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:16:32.879-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:16:32.879-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:16:33.996-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:16:34.128-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.257 seconds
+[2025-09-19T00:17:32.512-0500] {processor.py:161} INFO - Started process (PID=55345) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:17:32.522-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:17:32.523-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:17:32.523-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:17:33.599-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:17:33.746-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.240 seconds
+[2025-09-19T00:18:28.004-0500] {processor.py:161} INFO - Started process (PID=55601) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:18:28.006-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:18:28.007-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:18:28.007-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:18:29.512-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:18:29.679-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.679 seconds
+[2025-09-19T00:19:18.530-0500] {processor.py:161} INFO - Started process (PID=55831) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:19:18.544-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:19:18.545-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:19:18.544-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:19:19.820-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:19:19.988-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.462 seconds
+[2025-09-19T00:20:05.461-0500] {processor.py:161} INFO - Started process (PID=56039) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:20:05.470-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:20:05.472-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:20:05.471-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:20:06.635-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:20:06.824-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.368 seconds
+[2025-09-19T00:20:47.692-0500] {processor.py:161} INFO - Started process (PID=56233) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:20:47.700-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:20:47.701-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:20:47.701-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:20:48.379-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:20:48.507-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.818 seconds
+[2025-09-19T00:21:31.552-0500] {processor.py:161} INFO - Started process (PID=56428) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:21:31.558-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:21:31.560-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:21:31.559-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:21:33.198-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:21:33.326-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.782 seconds
+[2025-09-19T00:22:25.225-0500] {processor.py:161} INFO - Started process (PID=56663) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:22:25.227-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:22:25.228-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:22:25.228-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:22:27.066-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:22:27.738-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.518 seconds
+[2025-09-19T00:23:23.829-0500] {processor.py:161} INFO - Started process (PID=56915) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:23:23.830-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:23:23.831-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:23:23.831-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:23:24.724-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:23:24.860-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.035 seconds
+[2025-09-19T00:24:02.561-0500] {processor.py:161} INFO - Started process (PID=57100) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:24:02.563-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:24:02.564-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:24:02.564-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:24:03.762-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:24:03.900-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.342 seconds
+[2025-09-19T00:25:03.530-0500] {processor.py:161} INFO - Started process (PID=57390) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:25:03.532-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:25:03.533-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:25:03.532-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:25:04.583-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:25:04.724-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.200 seconds
+[2025-09-19T00:26:00.927-0500] {processor.py:161} INFO - Started process (PID=57659) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:26:00.936-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:26:00.937-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:26:00.936-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:26:01.917-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:26:02.083-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.160 seconds
+[2025-09-19T00:26:58.348-0500] {processor.py:161} INFO - Started process (PID=57931) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:26:58.350-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:26:58.351-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:26:58.350-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:26:59.314-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:26:59.463-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.117 seconds
+[2025-09-19T00:27:59.338-0500] {processor.py:161} INFO - Started process (PID=58211) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:27:59.340-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:27:59.344-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:27:59.343-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:28:01.180-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:28:01.447-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.116 seconds
+[2025-09-19T00:29:03.603-0500] {processor.py:161} INFO - Started process (PID=58520) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:29:03.604-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:29:03.605-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:29:03.605-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:29:04.199-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:29:04.331-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.732 seconds
+[2025-09-19T00:30:08.294-0500] {processor.py:161} INFO - Started process (PID=58821) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:30:08.295-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:30:08.297-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:30:08.296-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:30:09.536-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:30:09.680-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.389 seconds
+[2025-09-19T00:31:14.910-0500] {processor.py:161} INFO - Started process (PID=59155) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:31:14.912-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:31:14.913-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:31:14.913-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:31:15.948-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:31:16.097-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.192 seconds
+[2025-09-19T00:32:18.502-0500] {processor.py:161} INFO - Started process (PID=59478) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:32:18.510-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:32:18.511-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:32:18.511-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:32:19.437-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:32:19.640-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.142 seconds
+[2025-09-19T00:33:25.480-0500] {processor.py:161} INFO - Started process (PID=59806) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:33:25.482-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:33:25.483-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:33:25.483-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:33:26.658-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:33:26.879-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.402 seconds
+[2025-09-19T00:34:32.611-0500] {processor.py:161} INFO - Started process (PID=60143) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:34:32.613-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:34:32.615-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:34:32.614-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:34:33.693-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:34:33.836-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.230 seconds
+[2025-09-19T00:35:35.510-0500] {processor.py:161} INFO - Started process (PID=60458) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:35:35.511-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:35:35.512-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:35:35.512-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:35:36.051-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:35:36.185-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.678 seconds
+[2025-09-19T00:36:36.713-0500] {processor.py:161} INFO - Started process (PID=60776) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:36:36.715-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:36:36.717-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:36:36.716-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:36:37.691-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:36:37.865-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.156 seconds
+[2025-09-19T00:37:45.680-0500] {processor.py:161} INFO - Started process (PID=61096) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:37:45.683-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:37:45.684-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:37:45.684-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:37:47.229-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:37:47.601-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.927 seconds
+[2025-09-19T00:38:23.432-0500] {processor.py:161} INFO - Started process (PID=61272) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:38:23.433-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:38:23.434-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:38:23.434-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:38:23.964-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:38:24.092-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.664 seconds
+[2025-09-19T00:38:57.721-0500] {processor.py:161} INFO - Started process (PID=61434) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:38:57.722-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:38:57.723-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:38:57.723-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:38:58.271-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:38:58.396-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.677 seconds
+[2025-09-19T00:39:32.650-0500] {processor.py:161} INFO - Started process (PID=61605) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:39:32.652-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T00:39:32.653-0500] {logging_mixin.py:188} INFO - [2025-09-19T00:39:32.652-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:39:33.904-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T00:39:34.047-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.400 seconds
+[2025-09-19T01:09:07.123-0500] {processor.py:161} INFO - Started process (PID=61798) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:09:07.125-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T01:09:07.127-0500] {logging_mixin.py:188} INFO - [2025-09-19T01:09:07.126-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:09:08.505-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:09:08.719-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.600 seconds
+[2025-09-19T01:10:26.548-0500] {processor.py:161} INFO - Started process (PID=62154) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:10:26.551-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T01:10:26.553-0500] {logging_mixin.py:188} INFO - [2025-09-19T01:10:26.553-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:10:27.815-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:10:28.078-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.538 seconds
+[2025-09-19T01:11:38.723-0500] {processor.py:161} INFO - Started process (PID=62436) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:11:38.725-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T01:11:38.727-0500] {logging_mixin.py:188} INFO - [2025-09-19T01:11:38.726-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:11:40.013-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:11:40.190-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.472 seconds
+[2025-09-19T01:12:38.779-0500] {processor.py:161} INFO - Started process (PID=62697) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:12:38.781-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T01:12:38.782-0500] {logging_mixin.py:188} INFO - [2025-09-19T01:12:38.782-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:12:39.938-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:12:40.119-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.344 seconds
+[2025-09-19T01:13:33.348-0500] {processor.py:161} INFO - Started process (PID=62924) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:13:33.350-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T01:13:33.351-0500] {logging_mixin.py:188} INFO - [2025-09-19T01:13:33.351-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:13:34.628-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:13:34.870-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.527 seconds
+[2025-09-19T01:14:28.562-0500] {processor.py:161} INFO - Started process (PID=63151) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:14:28.565-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T01:14:28.567-0500] {logging_mixin.py:188} INFO - [2025-09-19T01:14:28.566-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:14:30.402-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T01:14:30.741-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.187 seconds
+[2025-09-19T03:21:22.589-0500] {processor.py:161} INFO - Started process (PID=64193) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T03:21:22.590-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T03:21:22.592-0500] {logging_mixin.py:188} INFO - [2025-09-19T03:21:22.591-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T03:21:23.613-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T03:21:23.722-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.136 seconds
+[2025-09-19T08:07:01.648-0500] {processor.py:161} INFO - Started process (PID=64586) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T08:07:01.650-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T08:07:01.650-0500] {logging_mixin.py:188} INFO - [2025-09-19T08:07:01.650-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T08:07:02.708-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T08:07:02.850-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.205 seconds
+[2025-09-19T10:06:46.901-0500] {processor.py:161} INFO - Started process (PID=64946) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:06:46.903-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:06:46.903-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:06:46.903-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:06:47.924-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:06:48.043-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.145 seconds
+[2025-09-19T10:07:29.866-0500] {processor.py:161} INFO - Started process (PID=65182) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:07:29.868-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:07:29.869-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:07:29.869-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:07:30.515-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:07:30.658-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.797 seconds
+[2025-09-19T10:08:09.955-0500] {processor.py:161} INFO - Started process (PID=65373) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:08:09.957-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:08:09.959-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:08:09.958-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:08:11.108-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:08:11.292-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.342 seconds
+[2025-09-19T10:09:20.847-0500] {processor.py:161} INFO - Started process (PID=65740) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:09:20.849-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:09:20.850-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:09:20.850-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:09:21.853-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:09:22.040-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.198 seconds
+[2025-09-19T10:10:21.262-0500] {processor.py:161} INFO - Started process (PID=66024) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:10:21.264-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:10:21.265-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:10:21.265-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:10:22.182-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:10:22.312-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.054 seconds
+[2025-09-19T10:11:25.681-0500] {processor.py:161} INFO - Started process (PID=66329) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:11:25.682-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:11:25.684-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:11:25.683-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:11:26.550-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:11:26.694-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.018 seconds
+[2025-09-19T10:12:29.129-0500] {processor.py:161} INFO - Started process (PID=66628) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:12:29.131-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:12:29.133-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:12:29.132-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:12:30.088-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:12:30.211-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.087 seconds
+[2025-09-19T10:13:26.124-0500] {processor.py:161} INFO - Started process (PID=66901) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:13:26.125-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:13:26.126-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:13:26.126-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:13:27.047-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:13:27.170-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.049 seconds
+[2025-09-19T10:14:22.495-0500] {processor.py:161} INFO - Started process (PID=67177) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:14:22.497-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:14:22.498-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:14:22.498-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:14:23.493-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:14:23.666-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.178 seconds
+[2025-09-19T10:14:57.870-0500] {processor.py:161} INFO - Started process (PID=67364) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:14:57.872-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:14:57.873-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:14:57.873-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:14:58.766-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:14:58.906-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.041 seconds
+[2025-09-19T10:15:58.992-0500] {processor.py:161} INFO - Started process (PID=67659) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:15:59.000-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T10:15:59.001-0500] {logging_mixin.py:188} INFO - [2025-09-19T10:15:59.001-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:15:59.558-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T10:15:59.701-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.712 seconds
+[2025-09-19T11:34:39.826-0500] {processor.py:161} INFO - Started process (PID=68011) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T11:34:39.827-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T11:34:39.829-0500] {logging_mixin.py:188} INFO - [2025-09-19T11:34:39.828-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T11:34:40.861-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T11:34:41.007-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.185 seconds
+[2025-09-19T12:15:06.678-0500] {processor.py:161} INFO - Started process (PID=68397) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:15:06.721-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:15:06.723-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:15:06.722-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:15:07.986-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:15:08.119-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.448 seconds
+[2025-09-19T12:16:44.120-0500] {processor.py:161} INFO - Started process (PID=68806) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:16:44.126-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:16:44.129-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:16:44.128-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:16:45.635-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:16:45.875-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.760 seconds
+[2025-09-19T12:17:57.995-0500] {processor.py:161} INFO - Started process (PID=69133) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:17:58.007-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:17:58.010-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:17:58.009-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:17:59.127-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:17:59.278-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.290 seconds
+[2025-09-19T12:19:00.421-0500] {processor.py:161} INFO - Started process (PID=69421) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:19:00.423-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:19:00.424-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:19:00.423-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:19:01.481-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:19:01.639-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.222 seconds
+[2025-09-19T12:19:58.438-0500] {processor.py:161} INFO - Started process (PID=69682) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:19:58.439-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:19:58.440-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:19:58.440-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:19:59.727-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:19:59.974-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.540 seconds
+[2025-09-19T12:21:00.594-0500] {processor.py:161} INFO - Started process (PID=69964) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:21:00.595-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:21:00.596-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:21:00.596-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:21:01.611-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:21:01.749-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.158 seconds
+[2025-09-19T12:22:02.060-0500] {processor.py:161} INFO - Started process (PID=70250) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:22:02.062-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:22:02.068-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:22:02.067-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:22:03.561-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:22:03.757-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.701 seconds
+[2025-09-19T12:22:57.697-0500] {processor.py:161} INFO - Started process (PID=70486) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:22:57.699-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:22:57.701-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:22:57.700-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:22:58.628-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:22:58.809-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.117 seconds
+[2025-09-19T12:23:44.545-0500] {processor.py:161} INFO - Started process (PID=70701) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:23:44.547-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:23:44.548-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:23:44.548-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:23:45.505-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:23:45.690-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.148 seconds
+[2025-09-19T12:24:25.879-0500] {processor.py:161} INFO - Started process (PID=70881) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:24:25.880-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:24:25.882-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:24:25.881-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:24:27.246-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:24:27.473-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.598 seconds
+[2025-09-19T12:25:10.085-0500] {processor.py:161} INFO - Started process (PID=71076) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:25:10.088-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:25:10.089-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:25:10.088-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:25:11.129-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:25:11.269-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.189 seconds
+[2025-09-19T12:25:52.939-0500] {processor.py:161} INFO - Started process (PID=71261) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:25:52.942-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:25:52.943-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:25:52.943-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:25:53.705-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:25:53.886-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.952 seconds
+[2025-09-19T12:26:47.863-0500] {processor.py:161} INFO - Started process (PID=71499) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:26:47.864-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:26:47.865-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:26:47.865-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:26:50.060-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:26:50.526-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.667 seconds
+[2025-09-19T12:27:44.506-0500] {processor.py:161} INFO - Started process (PID=71761) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:27:44.513-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:27:44.514-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:27:44.514-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:27:45.235-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:27:45.429-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.930 seconds
+[2025-09-19T12:28:42.573-0500] {processor.py:161} INFO - Started process (PID=72012) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:28:42.574-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:28:42.575-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:28:42.575-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:28:43.929-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:28:44.114-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.544 seconds
+[2025-09-19T12:29:36.390-0500] {processor.py:161} INFO - Started process (PID=72245) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:29:36.396-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:29:36.398-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:29:36.397-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:29:38.070-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:29:38.326-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.940 seconds
+[2025-09-19T12:30:47.760-0500] {processor.py:161} INFO - Started process (PID=72561) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:30:47.762-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:30:47.763-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:30:47.762-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:30:48.883-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:30:49.039-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.285 seconds
+[2025-09-19T12:31:46.473-0500] {processor.py:161} INFO - Started process (PID=72814) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:31:46.475-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:31:46.477-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:31:46.476-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:31:48.250-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:31:48.459-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.994 seconds
+[2025-09-19T12:32:41.863-0500] {processor.py:161} INFO - Started process (PID=73062) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:32:41.872-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:32:41.875-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:32:41.874-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:32:43.217-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:32:43.376-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.516 seconds
+[2025-09-19T12:33:39.060-0500] {processor.py:161} INFO - Started process (PID=73300) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:33:39.061-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:33:39.062-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:33:39.062-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:33:39.822-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:33:40.015-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.959 seconds
+[2025-09-19T12:34:24.614-0500] {processor.py:161} INFO - Started process (PID=73514) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:34:24.615-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:34:24.616-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:34:24.616-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:34:25.265-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:34:25.468-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.858 seconds
+[2025-09-19T12:35:05.168-0500] {processor.py:161} INFO - Started process (PID=73713) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:35:05.169-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:35:05.170-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:35:05.170-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:35:05.670-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:35:05.797-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.632 seconds
+[2025-09-19T12:36:06.648-0500] {processor.py:161} INFO - Started process (PID=74007) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:36:06.650-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:36:06.652-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:36:06.651-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:36:07.251-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:36:07.386-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.744 seconds
+[2025-09-19T12:37:08.039-0500] {processor.py:161} INFO - Started process (PID=74300) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:37:08.040-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:37:08.041-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:37:08.041-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:37:09.232-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:37:09.416-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.380 seconds
+[2025-09-19T12:38:26.745-0500] {processor.py:161} INFO - Started process (PID=74651) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:38:26.746-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:38:26.747-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:38:26.747-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:38:27.725-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:38:27.903-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.162 seconds
+[2025-09-19T12:39:21.525-0500] {processor.py:161} INFO - Started process (PID=74879) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:39:21.527-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:39:21.529-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:39:21.529-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:39:23.112-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:39:23.426-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.909 seconds
+[2025-09-19T12:40:08.561-0500] {processor.py:161} INFO - Started process (PID=75086) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:40:08.563-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:40:08.565-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:40:08.564-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:40:09.594-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:40:09.753-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.195 seconds
+[2025-09-19T12:40:52.884-0500] {processor.py:161} INFO - Started process (PID=75302) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:40:52.885-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:40:52.886-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:40:52.886-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:40:53.875-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:40:54.037-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.157 seconds
+[2025-09-19T12:41:38.070-0500] {processor.py:161} INFO - Started process (PID=75503) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:41:38.071-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:41:38.072-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:41:38.072-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:41:39.430-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:41:39.638-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.574 seconds
+[2025-09-19T12:42:27.201-0500] {processor.py:161} INFO - Started process (PID=75754) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:42:27.203-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:42:27.204-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:42:27.203-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:42:28.374-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:42:28.581-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.383 seconds
+[2025-09-19T12:43:19.831-0500] {processor.py:161} INFO - Started process (PID=75990) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:43:19.833-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:43:19.834-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:43:19.833-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:43:21.062-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:43:21.246-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.418 seconds
+[2025-09-19T12:44:08.723-0500] {processor.py:161} INFO - Started process (PID=76208) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:44:08.732-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:44:08.734-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:44:08.733-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:44:09.756-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:44:09.968-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.250 seconds
+[2025-09-19T12:45:01.596-0500] {processor.py:161} INFO - Started process (PID=76452) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:45:01.598-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:45:01.599-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:45:01.598-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:45:02.927-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:45:03.290-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.697 seconds
+[2025-09-19T12:45:56.427-0500] {processor.py:161} INFO - Started process (PID=76707) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:45:56.428-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:45:56.429-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:45:56.429-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:45:57.396-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:45:57.523-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.101 seconds
+[2025-09-19T12:46:47.070-0500] {processor.py:161} INFO - Started process (PID=76933) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:46:47.080-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:46:47.085-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:46:47.084-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:46:48.390-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:46:48.569-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.505 seconds
+[2025-09-19T12:47:42.581-0500] {processor.py:161} INFO - Started process (PID=77184) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:47:42.590-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:47:42.591-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:47:42.591-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:47:43.984-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:47:44.308-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.731 seconds
+[2025-09-19T12:48:38.360-0500] {processor.py:161} INFO - Started process (PID=77441) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:48:38.362-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:48:38.364-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:48:38.363-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:48:39.408-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:48:39.582-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.226 seconds
+[2025-09-19T12:49:29.694-0500] {processor.py:161} INFO - Started process (PID=77663) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:49:29.704-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:49:29.705-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:49:29.704-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:49:30.770-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:49:30.923-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.235 seconds
+[2025-09-19T12:50:23.336-0500] {processor.py:161} INFO - Started process (PID=77886) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:50:23.341-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:50:23.343-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:50:23.343-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:50:24.854-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:50:25.085-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.757 seconds
+[2025-09-19T12:51:15.511-0500] {processor.py:161} INFO - Started process (PID=78119) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:51:15.512-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:51:15.513-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:51:15.513-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:51:17.271-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:51:17.449-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.941 seconds
+[2025-09-19T12:52:08.357-0500] {processor.py:161} INFO - Started process (PID=78350) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:52:08.366-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:52:08.370-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:52:08.369-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:52:09.862-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:52:10.206-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.854 seconds
+[2025-09-19T12:53:01.754-0500] {processor.py:161} INFO - Started process (PID=78578) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:53:01.755-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:53:01.756-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:53:01.756-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:53:03.146-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:53:03.322-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.572 seconds
+[2025-09-19T12:53:57.625-0500] {processor.py:161} INFO - Started process (PID=78837) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:53:57.627-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:53:57.628-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:53:57.628-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:53:58.650-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:53:58.784-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.162 seconds
+[2025-09-19T12:54:41.570-0500] {processor.py:161} INFO - Started process (PID=79040) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:54:41.572-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:54:41.573-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:54:41.572-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:54:42.173-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:54:42.400-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.834 seconds
+[2025-09-19T12:55:40.791-0500] {processor.py:161} INFO - Started process (PID=79282) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:55:40.793-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:55:40.795-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:55:40.794-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:55:42.164-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:55:42.307-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.521 seconds
+[2025-09-19T12:56:35.010-0500] {processor.py:161} INFO - Started process (PID=79540) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:56:35.012-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:56:35.014-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:56:35.013-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:56:36.672-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:56:36.833-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.828 seconds
+[2025-09-19T12:57:26.685-0500] {processor.py:161} INFO - Started process (PID=79776) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:57:26.687-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:57:26.688-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:57:26.687-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:57:27.654-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:57:27.827-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.145 seconds
+[2025-09-19T12:58:17.616-0500] {processor.py:161} INFO - Started process (PID=80002) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:58:17.618-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:58:17.619-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:58:17.618-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:58:19.159-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:58:19.296-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.685 seconds
+[2025-09-19T12:59:03.962-0500] {processor.py:161} INFO - Started process (PID=80218) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:59:03.963-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:59:03.964-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:59:03.964-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:59:05.046-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:59:05.174-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.215 seconds
+[2025-09-19T12:59:51.269-0500] {processor.py:161} INFO - Started process (PID=80424) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:59:51.277-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T12:59:51.278-0500] {logging_mixin.py:188} INFO - [2025-09-19T12:59:51.278-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:59:52.467-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T12:59:52.631-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.366 seconds
+[2025-09-19T13:00:41.758-0500] {processor.py:161} INFO - Started process (PID=80653) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:00:41.760-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:00:41.763-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:00:41.762-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:00:42.991-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:00:43.347-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.596 seconds
+[2025-09-19T13:01:29.482-0500] {processor.py:161} INFO - Started process (PID=80876) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:01:29.484-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:01:29.495-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:01:29.485-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:01:30.552-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:01:30.682-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.206 seconds
+[2025-09-19T13:02:11.348-0500] {processor.py:161} INFO - Started process (PID=81067) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:02:11.358-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:02:11.360-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:02:11.360-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:02:12.517-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:02:12.676-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.334 seconds
+[2025-09-19T13:02:59.089-0500] {processor.py:161} INFO - Started process (PID=81279) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:02:59.091-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:02:59.093-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:02:59.093-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:03:00.280-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:03:00.436-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.353 seconds
+[2025-09-19T13:03:48.409-0500] {processor.py:161} INFO - Started process (PID=81490) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:03:48.411-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:03:48.413-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:03:48.412-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:03:49.821-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:03:50.010-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.605 seconds
+[2025-09-19T13:04:29.963-0500] {processor.py:161} INFO - Started process (PID=81693) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:04:29.965-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:04:29.966-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:04:29.966-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:04:30.935-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:04:31.133-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.173 seconds
+[2025-09-19T13:05:16.428-0500] {processor.py:161} INFO - Started process (PID=81900) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:05:16.430-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:05:16.431-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:05:16.430-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:05:17.486-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:05:17.666-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.241 seconds
+[2025-09-19T13:05:57.907-0500] {processor.py:161} INFO - Started process (PID=82108) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:05:57.909-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:05:57.910-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:05:57.910-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:05:58.863-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:05:58.995-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.092 seconds
+[2025-09-19T13:07:05.459-0500] {processor.py:161} INFO - Started process (PID=82442) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:07:05.461-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:07:05.462-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:07:05.462-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:07:06.409-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:07:06.548-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.093 seconds
+[2025-09-19T13:08:09.650-0500] {processor.py:161} INFO - Started process (PID=82751) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:08:09.652-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:08:09.653-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:08:09.653-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:08:10.716-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:08:10.890-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.245 seconds
+[2025-09-19T13:09:11.275-0500] {processor.py:161} INFO - Started process (PID=83041) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:09:11.276-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:09:11.277-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:09:11.276-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:09:11.791-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:09:11.913-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.642 seconds
+[2025-09-19T13:10:08.240-0500] {processor.py:161} INFO - Started process (PID=83312) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:10:08.241-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:10:08.241-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:10:08.241-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:10:08.771-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:10:08.896-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.660 seconds
+[2025-09-19T13:11:09.077-0500] {processor.py:161} INFO - Started process (PID=83600) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:11:09.079-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:11:09.081-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:11:09.080-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:11:10.098-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:11:10.286-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.213 seconds
+[2025-09-19T13:12:12.583-0500] {processor.py:161} INFO - Started process (PID=83902) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:12:12.585-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:12:12.586-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:12:12.586-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:12:13.486-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:12:13.630-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.050 seconds
+[2025-09-19T13:13:16.047-0500] {processor.py:161} INFO - Started process (PID=84209) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:13:16.049-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:13:16.050-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:13:16.049-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:13:17.053-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:13:17.172-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.129 seconds
+[2025-09-19T13:14:22.337-0500] {processor.py:161} INFO - Started process (PID=84528) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:14:22.339-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:14:22.341-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:14:22.341-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:14:23.273-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:14:23.443-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.112 seconds
+[2025-09-19T13:15:31.383-0500] {processor.py:161} INFO - Started process (PID=84866) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:15:31.384-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:15:31.386-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:15:31.385-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:15:31.931-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:15:32.058-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.678 seconds
+[2025-09-19T13:16:33.232-0500] {processor.py:161} INFO - Started process (PID=85169) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:16:33.233-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:16:33.234-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:16:33.234-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:16:33.805-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:16:33.942-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.715 seconds
+[2025-09-19T13:17:30.151-0500] {processor.py:161} INFO - Started process (PID=85442) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:17:30.152-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:17:30.153-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:17:30.153-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:17:31.049-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:17:31.172-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.025 seconds
+[2025-09-19T13:18:30.223-0500] {processor.py:161} INFO - Started process (PID=85723) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:18:30.224-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:18:30.226-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:18:30.225-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:18:30.754-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:18:30.917-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.698 seconds
+[2025-09-19T13:19:29.060-0500] {processor.py:161} INFO - Started process (PID=86005) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:19:29.068-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:19:29.070-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:19:29.069-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:19:29.878-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:19:30.020-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 0.963 seconds
+[2025-09-19T13:20:29.859-0500] {processor.py:161} INFO - Started process (PID=86294) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:20:29.861-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:20:29.862-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:20:29.862-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:20:30.879-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:20:31.022-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.167 seconds
+[2025-09-19T13:21:33.029-0500] {processor.py:161} INFO - Started process (PID=86590) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:21:33.038-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:21:33.039-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:21:33.039-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:21:34.041-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:21:34.170-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.145 seconds
+[2025-09-19T13:22:39.027-0500] {processor.py:161} INFO - Started process (PID=86904) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:22:39.028-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:22:39.029-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:22:39.029-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:22:40.040-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:22:40.172-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.149 seconds
+[2025-09-19T13:23:14.303-0500] {processor.py:161} INFO - Started process (PID=87093) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:23:14.305-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:23:14.306-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:23:14.306-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:23:15.203-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:23:15.345-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.045 seconds
+[2025-09-19T13:23:52.182-0500] {processor.py:161} INFO - Started process (PID=87278) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:23:52.184-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:23:52.185-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:23:52.185-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:23:53.182-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:23:53.324-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.146 seconds
+[2025-09-19T13:24:32.860-0500] {processor.py:161} INFO - Started process (PID=87478) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:24:32.869-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:24:32.871-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:24:32.870-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:24:33.955-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:24:34.082-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.226 seconds
+[2025-09-19T13:25:26.084-0500] {processor.py:161} INFO - Started process (PID=87704) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:25:26.092-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:25:26.094-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:25:26.094-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:25:27.119-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:25:27.292-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.211 seconds
+[2025-09-19T13:26:31.063-0500] {processor.py:161} INFO - Started process (PID=87989) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:26:31.102-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:26:31.113-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:26:31.113-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:26:33.936-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:26:34.218-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 3.160 seconds
+[2025-09-19T13:27:49.209-0500] {processor.py:161} INFO - Started process (PID=88326) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:27:49.212-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:27:49.218-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:27:49.213-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:27:50.776-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:27:51.028-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 1.829 seconds
+[2025-09-19T13:29:10.067-0500] {processor.py:161} INFO - Started process (PID=88653) to work on /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:29:10.069-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/etl_csv_dag.py for tasks to queue
+[2025-09-19T13:29:10.070-0500] {logging_mixin.py:188} INFO - [2025-09-19T13:29:10.070-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:29:12.074-0500] {processor.py:842} WARNING - No viable dags retrieved from /Users/tonyotim/airflow/dags/etl_csv_dag.py
+[2025-09-19T13:29:12.371-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/etl_csv_dag.py took 2.311 seconds

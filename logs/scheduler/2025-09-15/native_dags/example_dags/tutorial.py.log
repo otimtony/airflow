@@ -1,0 +1,466 @@
+[2025-09-15T13:52:28.897-0500] {processor.py:161} INFO - Started process (PID=32384) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:52:28.898-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T13:52:28.899-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:52:28.898-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:52:28.909-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:52:29.175-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:52:29.174-0500] {override.py:1769} INFO - Created Permission View: can delete on DAG:tutorial
+[2025-09-15T13:52:29.189-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:52:29.188-0500] {override.py:1769} INFO - Created Permission View: can edit on DAG:tutorial
+[2025-09-15T13:52:29.198-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:52:29.197-0500] {override.py:1769} INFO - Created Permission View: can read on DAG:tutorial
+[2025-09-15T13:52:29.198-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:52:29.198-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T13:52:29.209-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:52:29.209-0500] {dag.py:3058} INFO - Creating ORM DAG for tutorial
+[2025-09-15T13:52:29.223-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:52:29.223-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T13:52:29.246-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.350 seconds
+[2025-09-15T13:55:53.435-0500] {processor.py:161} INFO - Started process (PID=32734) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:55:53.436-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T13:55:53.437-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:55:53.437-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:55:53.448-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:55:53.616-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:55:53.616-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T13:55:53.638-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:55:53.638-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T13:55:53.664-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.230 seconds
+[2025-09-15T13:58:37.374-0500] {processor.py:161} INFO - Started process (PID=32827) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:58:37.376-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T13:58:37.376-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:58:37.376-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:58:37.390-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T13:58:37.562-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:58:37.562-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T13:58:37.583-0500] {logging_mixin.py:188} INFO - [2025-09-15T13:58:37.583-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T13:58:37.603-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.230 seconds
+[2025-09-15T14:00:57.663-0500] {processor.py:161} INFO - Started process (PID=32929) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:00:57.672-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:00:57.673-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:00:57.673-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:00:57.685-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:00:57.847-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:00:57.847-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:00:57.875-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:00:57.874-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:00:57.897-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.235 seconds
+[2025-09-15T14:03:18.420-0500] {processor.py:161} INFO - Started process (PID=32991) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:03:18.430-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:03:18.432-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:03:18.431-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:03:18.442-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:03:18.642-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:03:18.642-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:03:18.684-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:03:18.684-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:03:18.715-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.296 seconds
+[2025-09-15T14:05:37.837-0500] {processor.py:161} INFO - Started process (PID=33068) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:05:37.838-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:05:37.839-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:05:37.839-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:05:37.857-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:05:38.045-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:05:38.044-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:05:38.070-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:05:38.069-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:05:38.102-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.266 seconds
+[2025-09-15T14:07:53.501-0500] {processor.py:161} INFO - Started process (PID=33136) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:07:53.502-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:07:53.503-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:07:53.503-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:07:53.514-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:07:53.714-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:07:53.714-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:07:53.742-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:07:53.742-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:07:53.778-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.277 seconds
+[2025-09-15T14:10:12.000-0500] {processor.py:161} INFO - Started process (PID=33225) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:10:12.009-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:10:12.010-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:10:12.010-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:10:12.023-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:10:12.189-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:10:12.188-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:10:12.219-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:10:12.219-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:10:12.243-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.245 seconds
+[2025-09-15T14:12:19.549-0500] {processor.py:161} INFO - Started process (PID=33295) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:12:19.551-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:12:19.553-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:12:19.552-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:12:19.566-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:12:19.756-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:12:19.756-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:12:19.787-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:12:19.787-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:12:19.807-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.261 seconds
+[2025-09-15T14:14:39.172-0500] {processor.py:161} INFO - Started process (PID=33386) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:14:39.181-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:14:39.182-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:14:39.182-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:14:39.200-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:14:39.347-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:14:39.347-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:14:39.365-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:14:39.365-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:14:39.392-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.221 seconds
+[2025-09-15T14:16:44.038-0500] {processor.py:161} INFO - Started process (PID=33458) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:16:44.047-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:16:44.048-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:16:44.048-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:16:44.058-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:16:44.212-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:16:44.211-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:16:44.231-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:16:44.230-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:16:44.262-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.225 seconds
+[2025-09-15T14:18:41.997-0500] {processor.py:161} INFO - Started process (PID=33528) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:18:41.999-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:18:42.000-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:18:41.999-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:18:42.010-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:18:42.167-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:18:42.167-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:18:42.192-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:18:42.192-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:18:42.211-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.215 seconds
+[2025-09-15T14:21:03.774-0500] {processor.py:161} INFO - Started process (PID=33640) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:21:03.784-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:21:03.785-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:21:03.785-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:21:03.801-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:21:03.987-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:21:03.986-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:21:04.020-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:21:04.020-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:21:04.043-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.270 seconds
+[2025-09-15T14:23:34.885-0500] {processor.py:161} INFO - Started process (PID=33705) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:23:34.894-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:23:34.895-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:23:34.895-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:23:34.907-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:23:35.079-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:23:35.079-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:23:35.106-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:23:35.105-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:23:35.130-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.246 seconds
+[2025-09-15T14:26:16.773-0500] {processor.py:161} INFO - Started process (PID=33781) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:26:16.782-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:26:16.783-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:26:16.783-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:26:16.794-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:26:16.941-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:26:16.941-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:26:16.967-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:26:16.967-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:26:16.989-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.216 seconds
+[2025-09-15T14:28:57.871-0500] {processor.py:161} INFO - Started process (PID=33869) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:28:57.880-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:28:57.882-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:28:57.882-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:28:57.893-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:28:58.069-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:28:58.069-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:28:58.091-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:28:58.091-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:28:58.114-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.243 seconds
+[2025-09-15T14:31:10.133-0500] {processor.py:161} INFO - Started process (PID=34370) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:31:10.135-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:31:10.137-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:31:10.137-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:31:10.167-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:31:10.456-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:31:10.456-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:31:10.504-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:31:10.503-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:31:10.542-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.411 seconds
+[2025-09-15T14:33:42.241-0500] {processor.py:161} INFO - Started process (PID=34936) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:33:42.243-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:33:42.244-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:33:42.244-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:33:42.255-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:33:42.541-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:33:42.541-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:33:42.598-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:33:42.598-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:33:42.619-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.379 seconds
+[2025-09-15T14:36:23.352-0500] {processor.py:161} INFO - Started process (PID=36785) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:36:23.354-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:36:23.355-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:36:23.354-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:36:23.366-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:36:23.615-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:36:23.615-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:36:23.642-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:36:23.641-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:36:23.667-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.316 seconds
+[2025-09-15T14:38:25.615-0500] {processor.py:161} INFO - Started process (PID=37179) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:38:25.617-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:38:25.618-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:38:25.618-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:38:25.628-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:38:25.790-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:38:25.789-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:38:25.808-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:38:25.808-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:38:25.828-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.213 seconds
+[2025-09-15T14:40:41.269-0500] {processor.py:161} INFO - Started process (PID=37621) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:40:41.278-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:40:41.279-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:40:41.279-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:40:41.291-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:40:41.439-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:40:41.439-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:40:41.466-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:40:41.466-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:40:41.488-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.220 seconds
+[2025-09-15T14:42:40.241-0500] {processor.py:161} INFO - Started process (PID=37973) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:42:40.250-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:42:40.251-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:42:40.250-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:42:40.261-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:42:40.411-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:42:40.411-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:42:40.438-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:42:40.438-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:42:40.462-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.221 seconds
+[2025-09-15T14:44:35.149-0500] {processor.py:161} INFO - Started process (PID=38303) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:44:35.158-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:44:35.160-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:44:35.159-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:44:35.172-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:44:35.322-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:44:35.322-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:44:35.349-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:44:35.348-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:44:35.380-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.232 seconds
+[2025-09-15T14:46:49.877-0500] {processor.py:161} INFO - Started process (PID=38724) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:46:49.888-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:46:49.889-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:46:49.889-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:46:49.903-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:46:50.111-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:46:50.111-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:46:50.134-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:46:50.134-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:46:50.166-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.289 seconds
+[2025-09-15T14:49:00.762-0500] {processor.py:161} INFO - Started process (PID=39119) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:49:00.771-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:49:00.772-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:49:00.772-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:49:00.782-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:49:00.936-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:49:00.935-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:49:00.954-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:49:00.954-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:49:00.985-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.224 seconds
+[2025-09-15T14:51:12.050-0500] {processor.py:161} INFO - Started process (PID=39531) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:51:12.052-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:51:12.053-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:51:12.053-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:51:12.068-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:51:12.268-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:51:12.267-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:51:12.298-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:51:12.298-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:51:12.330-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.280 seconds
+[2025-09-15T14:53:31.813-0500] {processor.py:161} INFO - Started process (PID=40084) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:53:31.826-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:53:31.828-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:53:31.827-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:53:31.868-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:53:32.076-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:53:32.075-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:53:32.097-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:53:32.097-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:53:32.117-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.305 seconds
+[2025-09-15T14:55:47.921-0500] {processor.py:161} INFO - Started process (PID=40922) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:55:47.923-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:55:47.924-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:55:47.924-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:55:47.936-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:55:48.105-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:55:48.105-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:55:48.134-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:55:48.134-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:55:48.156-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.235 seconds
+[2025-09-15T14:58:24.507-0500] {processor.py:161} INFO - Started process (PID=41477) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:58:24.527-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T14:58:24.528-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:58:24.528-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:58:24.548-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T14:58:24.726-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:58:24.726-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T14:58:24.747-0500] {logging_mixin.py:188} INFO - [2025-09-15T14:58:24.747-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T14:58:24.771-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.265 seconds
+[2025-09-15T15:01:39.615-0500] {processor.py:161} INFO - Started process (PID=42036) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:01:39.624-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:01:39.626-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:01:39.626-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:01:39.648-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:01:39.869-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:01:39.869-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:01:39.891-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:01:39.891-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:01:39.915-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.301 seconds
+[2025-09-15T15:04:15.328-0500] {processor.py:161} INFO - Started process (PID=42489) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:04:15.338-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:04:15.341-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:04:15.340-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:04:15.355-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:04:15.544-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:04:15.544-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:04:15.567-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:04:15.567-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:04:15.591-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.263 seconds
+[2025-09-15T15:06:56.882-0500] {processor.py:161} INFO - Started process (PID=42975) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:06:56.891-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:06:56.892-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:06:56.891-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:06:56.904-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:06:57.101-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:06:57.100-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:06:57.126-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:06:57.126-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:06:57.151-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.270 seconds
+[2025-09-15T15:11:42.085-0500] {processor.py:161} INFO - Started process (PID=43757) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:11:42.088-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:11:42.090-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:11:42.089-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:11:42.115-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:11:42.595-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:11:42.595-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:11:42.621-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:11:42.620-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:11:42.653-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.570 seconds
+[2025-09-15T15:16:08.430-0500] {processor.py:161} INFO - Started process (PID=44525) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:16:08.439-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:16:08.440-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:16:08.440-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:16:08.453-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:16:08.646-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:16:08.645-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:16:08.678-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:16:08.677-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:16:08.707-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.277 seconds
+[2025-09-15T15:19:01.981-0500] {processor.py:161} INFO - Started process (PID=45026) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:19:01.983-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:19:01.985-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:19:01.984-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:19:02.000-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:19:02.206-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:19:02.205-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:19:02.232-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:19:02.232-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:19:02.257-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.278 seconds
+[2025-09-15T15:21:37.975-0500] {processor.py:161} INFO - Started process (PID=45482) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:21:37.984-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:21:37.985-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:21:37.985-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:21:38.000-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:21:38.188-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:21:38.187-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:21:38.219-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:21:38.218-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:21:38.243-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.269 seconds
+[2025-09-15T15:24:32.282-0500] {processor.py:161} INFO - Started process (PID=45957) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:24:32.284-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:24:32.286-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:24:32.286-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:24:32.310-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:24:32.644-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:24:32.644-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:24:32.711-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:24:32.711-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:24:32.771-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.489 seconds
+[2025-09-15T15:27:45.470-0500] {processor.py:161} INFO - Started process (PID=46524) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:27:45.484-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:27:45.486-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:27:45.485-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:27:45.503-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:27:45.787-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:27:45.787-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:27:45.840-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:27:45.839-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:27:45.869-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.403 seconds
+[2025-09-15T15:30:11.095-0500] {processor.py:161} INFO - Started process (PID=46936) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:30:11.104-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:30:11.105-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:30:11.105-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:30:11.118-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:30:11.272-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:30:11.272-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:30:11.292-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:30:11.291-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:30:11.312-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.218 seconds
+[2025-09-15T15:32:14.675-0500] {processor.py:161} INFO - Started process (PID=47321) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:32:14.684-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:32:14.686-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:32:14.685-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:32:14.697-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:32:14.846-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:32:14.846-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:32:14.874-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:32:14.874-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:32:14.896-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.222 seconds
+[2025-09-15T15:34:14.245-0500] {processor.py:161} INFO - Started process (PID=47670) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:34:14.254-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T15:34:14.255-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:34:14.254-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:34:14.266-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T15:34:14.435-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:34:14.435-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T15:34:14.454-0500] {logging_mixin.py:188} INFO - [2025-09-15T15:34:14.454-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T15:34:14.477-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.233 seconds
+[2025-09-15T16:20:37.212-0500] {processor.py:161} INFO - Started process (PID=48143) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T16:20:37.221-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T16:20:37.222-0500] {logging_mixin.py:188} INFO - [2025-09-15T16:20:37.222-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T16:20:37.234-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T16:20:37.386-0500] {logging_mixin.py:188} INFO - [2025-09-15T16:20:37.385-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T16:20:37.414-0500] {logging_mixin.py:188} INFO - [2025-09-15T16:20:37.413-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T16:20:37.435-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.223 seconds
+[2025-09-15T17:53:09.388-0500] {processor.py:161} INFO - Started process (PID=48750) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:53:09.397-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T17:53:09.399-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:53:09.398-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:53:09.412-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:53:09.603-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:53:09.603-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T17:53:09.624-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:53:09.624-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T17:53:09.644-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.257 seconds
+[2025-09-15T17:55:21.343-0500] {processor.py:161} INFO - Started process (PID=49126) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:55:21.352-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T17:55:21.353-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:55:21.353-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:55:21.365-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:55:21.516-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:55:21.516-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T17:55:21.543-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:55:21.543-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T17:55:21.565-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.223 seconds
+[2025-09-15T17:57:23.248-0500] {processor.py:161} INFO - Started process (PID=49471) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:57:23.250-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T17:57:23.250-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:57:23.250-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:57:23.262-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:57:23.437-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:57:23.437-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T17:57:23.457-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:57:23.457-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T17:57:23.478-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.230 seconds
+[2025-09-15T17:59:36.695-0500] {processor.py:161} INFO - Started process (PID=49890) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:59:36.696-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T17:59:36.697-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:59:36.697-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:59:36.709-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T17:59:36.876-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:59:36.876-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T17:59:36.896-0500] {logging_mixin.py:188} INFO - [2025-09-15T17:59:36.896-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T17:59:36.915-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.221 seconds
+[2025-09-15T18:02:19.455-0500] {processor.py:161} INFO - Started process (PID=50347) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:02:19.464-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:02:19.465-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:02:19.465-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:02:19.477-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:02:19.634-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:02:19.634-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:02:19.663-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:02:19.662-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:02:19.685-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.231 seconds
+[2025-09-15T18:04:56.485-0500] {processor.py:161} INFO - Started process (PID=50837) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:04:56.487-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:04:56.488-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:04:56.488-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:04:56.501-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:04:56.700-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:04:56.700-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:04:56.720-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:04:56.720-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:04:56.741-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.256 seconds
+[2025-09-15T18:07:22.026-0500] {processor.py:161} INFO - Started process (PID=51240) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:07:22.035-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:07:22.036-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:07:22.036-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:07:22.049-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:07:22.234-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:07:22.234-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:07:22.271-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:07:22.270-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:07:22.306-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.280 seconds
+[2025-09-15T18:09:36.193-0500] {processor.py:161} INFO - Started process (PID=51618) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:09:36.202-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:09:36.204-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:09:36.203-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:09:36.215-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:09:36.361-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:09:36.361-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:09:36.380-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:09:36.379-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:09:36.410-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.217 seconds
+[2025-09-15T18:12:00.608-0500] {processor.py:161} INFO - Started process (PID=52072) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:12:00.610-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:12:00.610-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:12:00.610-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:12:00.622-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:12:00.774-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:12:00.774-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:12:00.801-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:12:00.801-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:12:00.825-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.218 seconds
+[2025-09-15T18:14:07.023-0500] {processor.py:161} INFO - Started process (PID=52436) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:14:07.024-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:14:07.025-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:14:07.025-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:14:07.036-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:14:07.186-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:14:07.186-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:14:07.213-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:14:07.213-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:14:07.239-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.217 seconds
+[2025-09-15T18:16:08.367-0500] {processor.py:161} INFO - Started process (PID=52780) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:16:08.369-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:16:08.369-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:16:08.369-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:16:08.383-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:16:08.570-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:16:08.570-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:16:08.598-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:16:08.598-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:16:08.620-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.254 seconds
+[2025-09-15T18:18:10.654-0500] {processor.py:161} INFO - Started process (PID=53157) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:18:10.663-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:18:10.664-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:18:10.664-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:18:10.676-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:18:10.827-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:18:10.827-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:18:10.854-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:18:10.854-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:18:10.877-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.224 seconds
+[2025-09-15T18:20:10.450-0500] {processor.py:161} INFO - Started process (PID=53494) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:20:10.458-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:20:10.460-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:20:10.459-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:20:10.472-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:20:10.619-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:20:10.619-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:20:10.646-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:20:10.646-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:20:10.667-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.218 seconds
+[2025-09-15T18:22:11.937-0500] {processor.py:161} INFO - Started process (PID=53852) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:22:11.946-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:22:11.947-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:22:11.946-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:22:11.959-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:22:12.128-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:22:12.127-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:22:12.160-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:22:12.159-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:22:12.183-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.248 seconds
+[2025-09-15T18:25:15.753-0500] {processor.py:161} INFO - Started process (PID=54333) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:25:15.762-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:25:15.763-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:25:15.763-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:25:15.776-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:25:15.930-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:25:15.929-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:25:15.957-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:25:15.956-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:25:15.979-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.226 seconds
+[2025-09-15T18:27:13.565-0500] {processor.py:161} INFO - Started process (PID=54673) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:27:13.574-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:27:13.576-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:27:13.575-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:27:13.593-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:27:13.754-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:27:13.754-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:27:13.774-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:27:13.773-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:27:13.794-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.230 seconds
+[2025-09-15T18:29:13.885-0500] {processor.py:161} INFO - Started process (PID=55012) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:29:13.896-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:29:13.897-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:29:13.897-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:29:13.908-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:29:14.064-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:29:14.064-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:29:14.093-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:29:14.092-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:29:14.113-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.229 seconds
+[2025-09-15T18:31:18.038-0500] {processor.py:161} INFO - Started process (PID=55394) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:31:18.041-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:31:18.042-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:31:18.042-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:31:18.052-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:31:18.211-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:31:18.210-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:31:18.241-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:31:18.241-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:31:18.264-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.228 seconds
+[2025-09-15T18:33:16.658-0500] {processor.py:161} INFO - Started process (PID=55727) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:33:16.666-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:33:16.668-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:33:16.667-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:33:16.681-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:33:16.837-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:33:16.837-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:33:16.866-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:33:16.865-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:33:16.889-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.232 seconds
+[2025-09-15T18:35:21.384-0500] {processor.py:161} INFO - Started process (PID=56095) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:35:21.392-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:35:21.394-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:35:21.393-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:35:21.404-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:35:21.556-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:35:21.556-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:35:21.576-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:35:21.576-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:35:21.608-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.225 seconds
+[2025-09-15T18:37:24.691-0500] {processor.py:161} INFO - Started process (PID=56473) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:37:24.692-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:37:24.693-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:37:24.693-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:37:24.704-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:37:24.861-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:37:24.860-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:37:24.889-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:37:24.888-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:37:24.911-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.221 seconds
+[2025-09-15T18:39:25.190-0500] {processor.py:161} INFO - Started process (PID=56813) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:39:25.199-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:39:25.200-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:39:25.200-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:39:25.212-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:39:25.365-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:39:25.365-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:39:25.393-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:39:25.392-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:39:25.415-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.225 seconds
+[2025-09-15T18:41:27.999-0500] {processor.py:161} INFO - Started process (PID=57177) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:41:28.008-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:41:28.009-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:41:28.009-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:41:28.025-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:41:28.263-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:41:28.263-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:41:28.295-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:41:28.295-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:41:28.336-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.337 seconds
+[2025-09-15T18:43:29.182-0500] {processor.py:161} INFO - Started process (PID=57536) to work on /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:43:29.192-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-15T18:43:29.193-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:43:29.193-0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:43:29.208-0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-09-15T18:43:29.399-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:43:29.399-0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-09-15T18:43:29.425-0500] {logging_mixin.py:188} INFO - [2025-09-15T18:43:29.425-0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-09-14 00:00:00+00:00, run_after=2025-09-15 00:00:00+00:00
+[2025-09-15T18:43:29.444-0500] {processor.py:183} INFO - Processing /Users/tonyotim/Projects/Python/etl/airflow_env/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.263 seconds

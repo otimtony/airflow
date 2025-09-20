@@ -1,0 +1,200 @@
+[2025-09-17T17:21:31.976-0500] {processor.py:161} INFO - Started process (PID=27339) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:21:31.977-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:21:31.978-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:21:31.978-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:21:32.012-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:21:32.505-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:21:32.504-0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:test_postgres_connection
+[2025-09-17T17:21:32.564-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:21:32.563-0500] {override.py:1829} INFO - Created Permission View: can read on DAG:test_postgres_connection
+[2025-09-17T17:21:32.617-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:21:32.616-0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:test_postgres_connection
+[2025-09-17T17:21:32.618-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:21:32.618-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:21:32.639-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:21:32.638-0500] {dag.py:3118} INFO - Creating ORM DAG for test_postgres_connection
+[2025-09-17T17:21:32.640-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:21:32.639-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:21:32.707-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.734 seconds
+[2025-09-17T17:23:04.592-0500] {processor.py:161} INFO - Started process (PID=27749) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:23:04.594-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:23:04.596-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:23:04.595-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:23:04.647-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:23:04.825-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:23:04.824-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:23:04.918-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:23:04.917-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:23:04.982-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.400 seconds
+[2025-09-17T17:23:54.250-0500] {processor.py:161} INFO - Started process (PID=27979) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:23:54.252-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:23:54.253-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:23:54.253-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:23:54.304-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:23:54.514-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:23:54.514-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:23:54.589-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:23:54.588-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:23:54.616-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.372 seconds
+[2025-09-17T17:24:33.824-0500] {processor.py:161} INFO - Started process (PID=28166) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:24:33.826-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:24:33.827-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:24:33.827-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:24:33.876-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:24:34.040-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:24:34.039-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:24:34.117-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:24:34.116-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:24:34.139-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.319 seconds
+[2025-09-17T17:25:11.203-0500] {processor.py:161} INFO - Started process (PID=28345) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:25:11.204-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:25:11.206-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:25:11.205-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:25:11.251-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:25:11.407-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:25:11.406-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:25:11.481-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:25:11.480-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:25:11.501-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.305 seconds
+[2025-09-17T17:25:46.640-0500] {processor.py:161} INFO - Started process (PID=28515) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:25:46.642-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:25:46.643-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:25:46.643-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:25:46.681-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:25:46.869-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:25:46.869-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:25:46.944-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:25:46.944-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:25:46.975-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.339 seconds
+[2025-09-17T17:26:20.170-0500] {processor.py:161} INFO - Started process (PID=28667) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:26:20.172-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:26:20.173-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:26:20.173-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:26:20.211-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:26:20.356-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:26:20.355-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:26:20.432-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:26:20.431-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:26:20.462-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.295 seconds
+[2025-09-17T17:27:24.162-0500] {processor.py:161} INFO - Started process (PID=28966) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:27:24.170-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:27:24.171-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:27:24.171-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:27:24.212-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:27:24.364-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:27:24.363-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:27:24.483-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:27:24.483-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:27:24.541-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.383 seconds
+[2025-09-17T17:28:29.155-0500] {processor.py:161} INFO - Started process (PID=29266) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:28:29.163-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:28:29.166-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:28:29.165-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:28:29.201-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:28:29.362-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:28:29.361-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:28:29.430-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:28:29.430-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:28:29.459-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.309 seconds
+[2025-09-17T17:29:03.297-0500] {processor.py:161} INFO - Started process (PID=29427) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:29:03.299-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:29:03.301-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:29:03.300-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:29:03.339-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:29:03.498-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:29:03.498-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:29:03.574-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:29:03.574-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:29:03.608-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.317 seconds
+[2025-09-17T17:30:07.462-0500] {processor.py:161} INFO - Started process (PID=29728) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:30:07.464-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:30:07.466-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:30:07.466-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:30:07.518-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:30:07.677-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:30:07.676-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:30:07.752-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:30:07.752-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:30:07.784-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.328 seconds
+[2025-09-17T17:31:12.297-0500] {processor.py:161} INFO - Started process (PID=30036) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:31:12.298-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:31:12.299-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:31:12.299-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:31:12.338-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:31:12.502-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:31:12.501-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:31:12.588-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:31:12.588-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:31:12.612-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.318 seconds
+[2025-09-17T17:31:47.464-0500] {processor.py:161} INFO - Started process (PID=30205) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:31:47.466-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:31:47.467-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:31:47.467-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:31:47.514-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:31:47.835-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:31:47.835-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:31:47.906-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:31:47.906-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:31:47.983-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.522 seconds
+[2025-09-17T17:32:24.806-0500] {processor.py:161} INFO - Started process (PID=30383) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:32:24.808-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:32:24.810-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:32:24.809-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:32:24.858-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:32:25.037-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:32:25.037-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:32:25.118-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:32:25.117-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:32:25.180-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.378 seconds
+[2025-09-17T17:33:01.198-0500] {processor.py:161} INFO - Started process (PID=30556) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:33:01.199-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:33:01.200-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:33:01.199-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:33:01.241-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:33:01.398-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:33:01.398-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:33:01.479-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:33:01.478-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:33:01.511-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.317 seconds
+[2025-09-17T17:33:37.907-0500] {processor.py:161} INFO - Started process (PID=30726) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:33:37.909-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:33:37.911-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:33:37.911-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:33:37.996-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:33:38.347-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:33:38.346-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:33:38.453-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:33:38.453-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:33:38.479-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.576 seconds
+[2025-09-17T17:34:12.986-0500] {processor.py:161} INFO - Started process (PID=30894) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:34:12.996-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T17:34:12.997-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:34:12.997-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:34:13.048-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T17:34:13.196-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:34:13.195-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T17:34:13.268-0500] {logging_mixin.py:188} INFO - [2025-09-17T17:34:13.268-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T17:34:13.289-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.306 seconds
+[2025-09-17T18:04:23.469-0500] {processor.py:161} INFO - Started process (PID=31232) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:04:23.471-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:04:23.473-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:04:23.472-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:04:23.533-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:04:23.771-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:04:23.770-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:04:23.858-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:04:23.857-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:04:23.884-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.422 seconds
+[2025-09-17T18:21:25.308-0500] {processor.py:161} INFO - Started process (PID=31485) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:21:25.314-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:21:25.316-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:21:25.316-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:21:25.405-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:21:25.733-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:21:25.732-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:21:25.835-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:21:25.835-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:21:25.876-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.575 seconds
+[2025-09-17T18:22:25.122-0500] {processor.py:161} INFO - Started process (PID=31735) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:22:25.124-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:22:25.126-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:22:25.126-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:22:25.198-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:22:25.442-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:22:25.441-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:22:25.543-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:22:25.542-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:22:25.623-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.507 seconds
+[2025-09-17T18:23:21.723-0500] {processor.py:161} INFO - Started process (PID=31972) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:23:21.730-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:23:21.732-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:23:21.732-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:23:21.789-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:23:21.992-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:23:21.991-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:23:22.076-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:23:22.076-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:23:22.148-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.430 seconds
+[2025-09-17T18:24:19.940-0500] {processor.py:161} INFO - Started process (PID=32214) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:24:19.943-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:24:19.944-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:24:19.944-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:24:20.001-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:24:20.230-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:24:20.229-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:24:20.328-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:24:20.328-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:24:20.357-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.422 seconds
+[2025-09-17T18:25:16.445-0500] {processor.py:161} INFO - Started process (PID=32448) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:25:16.448-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:25:16.450-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:25:16.450-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:25:16.510-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:25:16.744-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:25:16.744-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:25:16.846-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:25:16.845-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:25:16.985-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.547 seconds
+[2025-09-17T18:26:10.734-0500] {processor.py:161} INFO - Started process (PID=32676) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:26:10.744-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:26:10.746-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:26:10.745-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:26:10.800-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:26:11.051-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:26:11.050-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:26:11.162-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:26:11.162-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:26:11.232-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.502 seconds
+[2025-09-17T18:27:05.342-0500] {processor.py:161} INFO - Started process (PID=32904) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:27:05.351-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:27:05.352-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:27:05.352-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:27:05.403-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:27:05.647-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:27:05.646-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:27:05.741-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:27:05.741-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:27:05.776-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.440 seconds
+[2025-09-17T18:28:00.031-0500] {processor.py:161} INFO - Started process (PID=33133) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:28:00.033-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:28:00.035-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:28:00.035-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:28:00.092-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:28:00.441-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:28:00.440-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:28:00.568-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:28:00.567-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:28:00.647-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 0.626 seconds
+[2025-09-17T18:35:29.347-0500] {processor.py:161} INFO - Started process (PID=34065) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:35:29.364-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:35:29.371-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:35:29.369-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:35:29.611-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:35:32.582-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:35:32.579-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:35:33.524-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:35:33.521-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:35:33.788-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 4.470 seconds
+[2025-09-17T18:47:53.252-0500] {processor.py:161} INFO - Started process (PID=35711) to work on /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:47:53.262-0500] {processor.py:830} INFO - Processing file /Users/tonyotim/airflow/dags/database_connection.py for tasks to queue
+[2025-09-17T18:47:53.271-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:47:53.268-0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:47:53.774-0500] {processor.py:840} INFO - DAG(s) 'test_postgres_connection' retrieved from /Users/tonyotim/airflow/dags/database_connection.py
+[2025-09-17T18:47:55.942-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:47:55.939-0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-17T18:47:56.749-0500] {logging_mixin.py:188} INFO - [2025-09-17T18:47:56.746-0500] {dag.py:3954} INFO - Setting next_dagrun for test_postgres_connection to None, run_after=None
+[2025-09-17T18:47:56.937-0500] {processor.py:183} INFO - Processing /Users/tonyotim/airflow/dags/database_connection.py took 3.735 seconds
